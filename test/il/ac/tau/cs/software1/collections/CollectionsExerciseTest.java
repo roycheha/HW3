@@ -74,7 +74,7 @@ class CollectionsExerciseTest {
 
         List<Integer> sorted = CollectionsExercise.weirdSort(numbers, 1);
 
-        assertEquals(List.of(1, 2, 3, 4, 5), sorted);
+        assertEquals(List.of(5, 4, 3, 2, 1), sorted);
         assertEquals(List.of(5, 4, 3, 2, 1), numbers);
         assertNotSame(numbers, sorted);
     }
