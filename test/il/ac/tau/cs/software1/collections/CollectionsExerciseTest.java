@@ -68,4 +68,14 @@ class CollectionsExerciseTest {
         assertEquals(List.of(5, 4, 3, 2, 1), numbers);
         assertNotSame(numbers, sorted);
     }
+    @Test
+    void q15_anothertest() {
+        List<Integer> numbers = new ArrayList<>(List.of(5, 4, 3, 2, 1));
+
+        List<Integer> sorted = CollectionsExercise.weirdSort(numbers, 1);
+
+        assertEquals(List.of(5, 4, 3, 2, 1), sorted);
+        assertEquals(List.of(5, 4, 3, 2, 1), numbers);
+        assertNotSame(numbers, sorted);
+    }
 }
